@@ -17,7 +17,7 @@ A =  105.5
 options = {'METHOD': 'scf/6-31g*',
             'FD': 'HESSIAN}
 
-ret = pyvpt2(mol, **options)
+ret = pyvpt2.vpt2(mol, **options)
 ```
 
 ### Options list:
