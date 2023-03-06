@@ -14,6 +14,10 @@ R = 0.9473
 A =  105.5
 """)
 
+# set psi4 module options here
+psi4.set_options({'e_convergence': 10,
+                  'd_convergence': 10})
+
 options = {'METHOD': 'scf/6-31g*',
             'FD': 'HESSIAN}
 
